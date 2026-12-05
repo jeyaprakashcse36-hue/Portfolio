@@ -1,0 +1,28 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Private portfolio knowledge documents
+backend/documents/*
+!backend/documents/.gitkeep
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Editors
+.vscode/
+.idea/
