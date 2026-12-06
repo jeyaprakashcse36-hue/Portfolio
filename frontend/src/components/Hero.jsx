@@ -170,7 +170,7 @@ function Hero() {
             </div>
             <div className="hero-portrait-frame">
               <img
-                src="/images/jeya-prakash.jpg"
+                src={`${import.meta.env.BASE_URL}images/jeya-prakash.jpg`}
                 alt=""
                 width="960"
                 height="640"
